@@ -68,6 +68,9 @@ final class SignupController extends AbstractController
                     'Unfortunately, the following error occured ' . 
                     'while processing your request:');
                 $this->addFlash('error', $e->getMessage());
+                // A bit of a hack.
+                $this->addFlash('error', 
+                    'Please ensure your username isn\'t already in use.');
                 return $this->redirect($request->getUri());
             }
         }

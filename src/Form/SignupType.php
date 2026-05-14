@@ -61,7 +61,7 @@ class SignupType extends AbstractType
                         message: 'Please choose a password.'
                     ),
                     new Regex(
-                        pattern: '/^[^"]{6,32}$/i'
+                        pattern: '/^[^"]{6,16}$/i'
                     )
                 ],
             ])
